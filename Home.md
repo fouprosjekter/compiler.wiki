@@ -4,7 +4,7 @@
 
 Dette prosjektet har som målsetning å inneholde parsere for kompilator for forskjellige språk samt muligens en multi-bytecode-format VM. Det meste av koden er skrevet i Java med noen få linjer C-kode for å skrive native maskinkodeinstruksjoner til minne og eksekvere disse.
 
-## Ordforlaring/generelt om kompilatorer
+## Ordforklaringer
 
 Kompilatorer er verktøy som gjør om fra programkode (kildekode) skrevet av programmerere til noen form for binærkode som enklere og raskere kan eksekveres av prosessoreren på en datamaskin.
 
@@ -17,7 +17,7 @@ Kompilatorer er verktøy som gjør om fra programkode (kildekode) skrevet av pro
  - finne ut hvor rask en kompilator kan gjøres (i tid det tar å kompilere).
  - se om en kan skrive i Java en virtuell maskin for eksekvering av bytekode.
 
-## nytte-målsetninger
+## Nytte-målsetninger
  - Kunne konvertere Java til Javascript slik at kan utvikle interaktive websider i Java.
  - Kunne kompilere Java-kode til eksekverbare filer slik at kan skrive systemsoftware i Java som kan kjøres uten å installere n JVM. Mye systemsoftware er per i dag skrevet i lavnivå språk som C som er langt mere utsatt for kritiske sikkerhetsproblemer og minnelekkasjer med mere, det er også mere tungvindt å utvikle/vedlikeholde. Mye av denne koden kunne like gjerne vært implementer ti Java eller C# og kjørt like raskt, om ikke raskere. F.eks minne-allokering er raskere å utføre i disse enn i C/C++ (men en må i stedet tidvis rydde opp i minnet, noe som ikke er et problem for ikke-tidskritisk programvare, slik som desktopmiljøer).
   
